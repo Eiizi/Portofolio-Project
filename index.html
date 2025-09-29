@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio | Muhammad Rozy</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="#hero" class="logo-link">
+          <img src="Logos.png" alt="Logo Muhammad Rozy" class="logo-img" />
+        </a>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-content">
+          <p class="hero-intro">Halo, saya</p>
+          <h1>Muhammad Rozy</h1>
+          <p class="hero-subtitle">
+            Saya seorang <span class="typing-text"></span>
+          </p>
+          <div class="hero-buttons">
+            <a href="#portfolio" class="btn">Lihat Proyek Saya.</a>
+            <a
+              href="assets/CV Muhammad Rozy Alamsyah.pdf"
+              download
+              class="btn btn-secondary"
+              >Unduh CV Saya.</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-col-1">
+              <img
+                src="Gueh.png"
+                alt="Foto Muhammad Rozy"
+                class="profile-pic"
+              />
+            </div>
+
+            <div class="about-col-2">
+              <h2 class="section-title-left">Tentang Saya</h2>
+              <p class="about-intro">
+                Mahasiswa aktif Teknik Informatika di Universitas 17 Agustus
+                1945 dengan pemahaman mendalam pada pengembangan back-end dan
+                manajemen database. Memiliki keterampilan dalam merancang dan
+                membangun sisi server aplikasi web yang efisien. Saat ini
+                mencari kesempatan untuk mengaplikasikan ilmu yang dimiliki,
+                berkontribusi secara nyata dalam proyek IT, serta mengembangkan
+                keahlian lebih lanjut di lingkungan yang dinamis. Dikenal
+                sebagai pribadi yang adaptif dan memiliki semangat belajar yang
+                tinggi.
+              </p>
+
+              <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">
+                  Skills
+                </p>
+                <p class="tab-links" onclick="opentab('experience')">
+                  Pengalaman
+                </p>
+                <p class="tab-links" onclick="opentab('education')">
+                  Pendidikan
+                </p>
+              </div>
+
+              <div class="tab-contents active-tab" id="skills">
+                <ul>
+                  <li><span>UI/UX</span><br />Mendesain Web/App Interface.</li>
+                  <li>
+                    <span>Web Development</span><br />Membangun Website dari
+                    awal dengan menggunakan Framework Laravel.
+                  </li>
+                  <li>
+                    <span>Jaringan dan Hardware</span><br />Analisa Jaringan
+                    serta Hardware yang digunakan.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tab-contents" id="experience">
+                <ul>
+                  <li>
+                    <span>Apr 2025 - Jul 2025</span><br />Dinas Kesehatan Jawa
+                    Timur - Sebagai Web Development
+                  </li>
+                  <li>
+                    <span> Sep 2020 - Nov 2020</span><br />Dinas Komunikasi dan
+                    Informatika Surabaya - Sebagai Teknisi Lapangan
+                  </li>
+                  <li>
+                    <span> Aug 2020 - Feb 2021</span><br />Agenda Kota Surabaya
+                    - Sebagai Desain UI Feeds Instagram Agenda Kota Surabaya
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tab-contents" id="education">
+                <ul>
+                  <li>
+                    <span>2022 - Saat ini</span><br />S1 Teknik Informatika -
+                    Universitas 17 Agustus 1945 Surabaya
+                  </li>
+                  <li><span>2018 - 2021</span><br />SMK Negeri 6 Surabaya</li>
+                  <li><span>2015 - 2018</span><br />SMP Negeri 32 Surabaya</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio">
+        <div class="container">
+          <h2 class="section-title">Portofolio Proyek</h2>
+          <div class="portfolio-grid">
+            <div class="portfolio-item">
+              <img src="Projek-1.png" alt="Proyek Dinas Kesehatan" />
+              <h3>Proyek Dinas Kesehatan Jawa Timur</h3>
+              <p>
+                Pada Proyek ini, saya ditugaskan untuk membuat sebuah sistem
+                yang dapat memigrasi sebuah data inti Perusahaan sehingga dapat
+                di akses oleh para Pegawai Dinas Kesehatan untuk menpatkan data
+                Per kota yang ada di Jawa Timur.
+              </p>
+            </div>
+            <div class="portfolio-item">
+              <img src="Projek-2.png" alt="Gambar Proyek 2" />
+              <h3>Building Mobile Apps Pitutur AI</h3>
+              <p>
+                Projek Ini Merancang sebuah applikasi berbasis AI yang dapat
+                digunakan untuk membantu UMKM dalam melakukan tindakan seperti
+                pemesanan barang pokok, penghitungan untuk pendapatan perhari
+                yang dilengkapi dengan percakapan melalui AI Persona, Applikasi
+                ini menggunakan framework Flutter yang nanti akan di
+                integrasikan kedalam kecerdasan buatan.
+              </p>
+            </div>
+            <div class="portfolio-item">
+              <img src="Ts.png" alt="Gambar Proyek 3" />
+              <h3>Sistem Auto Shorting Toko</h3>
+              <p>
+                Perancangan sistem barang Autoshorting yang digunakan pada toko
+                untuk mengetahui jumlah barang yang tersedia, serta melakukan
+                perhitungan harga barang dan stock yang tersedia. Sistem ini
+                menggunakan Framework Flutter untuk dasar tampilan serta
+                kegunaannya dan pengkoneksian database menggunakan Firebase
+                untuk menyimpan data pendapatan harian serta memantau stock yang
+                tersedia.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-left">
+            <h2 class="section-title-left">Hubungi Saya</h2>
+            <p>
+              <i class="fa-solid fa-paper-plane"></i> ozikurniawan12@gmail.com
+            </p>
+            <p><i class="fa-solid fa-phone-square-alt"></i> 0895801219766</p>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/in/muhammad-rozy"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="https://www.instagram.com/ojikinaja/"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://github.com/Eiizi"
+                ><i class="fab fa-github"></i
+              ></a>
+            </div>
+            <a
+              href="assets/CV Muhammad Rozy Alamsyah.pdf"
+              download
+              class="btn btn2"
+              >Unduh CV Saya</a
+            >
+          </div>
+
+          <div class="contact-right">
+            <form>
+              <input type="text" name="Name" placeholder="Nama Anda" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Email Anda"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Pesan Anda"
+              ></textarea>
+              <button type="submit" class="btn btn2">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>
+            &copy; 2025 Muhammad Rozy. Universitas 17 Agustus 1945 Surabaya.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
